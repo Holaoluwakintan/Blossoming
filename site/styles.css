@@ -262,7 +262,7 @@ ul,ol{list-style:none}
 .seg button.on{color:#000}
 .seg-pill{position:absolute;top:4px;bottom:4px;left:4px;width:calc(50% - 4px);border-radius:999px;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.12);transition:transform .45s var(--ease)}
 .seg.v .seg-pill{transform:translateX(100%)}
-.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;animation:fadeup .6s var(--ease)}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;animation:fadeup .6s var(--ease)}
 @keyframes fadeup{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
 .plan{position:relative;background:#fff;border-radius:28px;padding:30px 26px 26px;display:flex;flex-direction:column}
 .plan.pop{box-shadow:inset 0 0 0 2px var(--acc)}
@@ -413,3 +413,8 @@ a.libc:hover{background:#12201a}
 }
 
 .ck-ic{display:block;width:64px;height:64px;border-radius:16px;margin-bottom:18px;box-shadow:0 12px 30px -14px rgba(16,90,50,.6)}
+
+.vidph{background:linear-gradient(160deg,#1c1c22,#0d0d11);display:grid;place-items:center}
+.vidph-in{display:grid;gap:6px;text-align:center;color:#fff}
+.vidph-in b{font-size:20px;letter-spacing:-.02em}
+.vidph-in small{font-size:13px;color:rgba(255,255,255,.65);text-transform:uppercase;letter-spacing:.14em}
