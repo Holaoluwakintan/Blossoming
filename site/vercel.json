@@ -57,7 +57,11 @@
   },
   {
    "source": "/download/bible-arena",
-   "destination": "https://bible-arena-app.vercel.app/bible-arena.apk"
-  }
+   "destination": "https://play.google.com/store/apps/details?id=com.holaoluwakintan.biblearena"
+  },
+    {
+      "source": "/download/crackit",
+      "destination": "https://play.google.com/store/apps/details?id=com.holaoluwakintan.crackit"
+    }
  ]
 }
