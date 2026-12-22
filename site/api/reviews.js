@@ -4,7 +4,7 @@ const crypto = require('crypto');
 const SB = process.env.SUPABASE_URL, KEY = process.env.SUPABASE_SECRET_KEY;
 const ADMIN = process.env.REVIEWS_ADMIN_KEY || '', SALT = process.env.REVIEWS_SALT || 'blossom';
 const BUCKET = 'blossom-reviews', OBJ = 'index.json';
-const APPS = ['blossom', 'ranti', 'voicepad', 'biblearena'];
+const APPS = ['blossom', 'ranti', 'voicepad', 'biblearena', 'crackit'];
 const H = { apikey: KEY, Authorization: 'Bearer ' + KEY };
 const BAD = /\b(fuck\w*|shit\w*|bitch\w*|cunt\w*|nigg\w*|dick(head)?s?|pussy|asshole|bastard|whore|slut|motherfucker|ashawo|olodo|mumu)\b/i;
 const LINK = /(https?:\/\/|www\.)\S+/i;
