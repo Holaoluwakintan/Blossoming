@@ -418,3 +418,10 @@ a.libc:hover{background:#12201a}
 .vidph-in{display:grid;gap:6px;text-align:center;color:#fff}
 .vidph-in b{font-size:20px;letter-spacing:-.02em}
 .vidph-in small{font-size:13px;color:rgba(255,255,255,.65);text-transform:uppercase;letter-spacing:.14em}
+
+/* showcase text tiles (projects/sites without screenshot assets) */
+.btile,.wtile{display:flex;align-items:center;justify-content:center;background:linear-gradient(150deg,var(--tile),color-mix(in srgb,var(--tile) 55%,#000));color:#fff}
+.btile{height:300px}
+.wtile{height:260px}
+.btile span,.wtile span{font-size:84px;font-weight:800;letter-spacing:-.05em;opacity:.92;text-shadow:0 10px 30px rgba(0,0,0,.35)}
+.bbody .lnk+.lnk{margin-top:2px}
