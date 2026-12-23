@@ -36,6 +36,7 @@ ul,ol{list-style:none}
 .btn-lg{min-height:54px;padding:0 28px;font-size:17px}
 .btn-full{width:100%}
 .btn-dark{background:#1d1d1f;color:#fff}.btn-dark:hover{background:#000}
+.btn-fb{background:#1877f2;color:#fff}.btn-fb:hover{background:#1466d6}
 .btn-light{background:#fff;color:#000}.btn-light:hover{background:#e8e8ed}
 .btn-line{box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.35);color:#fff}.btn-line:hover{box-shadow:inset 0 0 0 1.5px #fff}
 .btn-ghost{box-shadow:inset 0 0 0 1.5px var(--line);color:var(--ink);background:#fff}.btn-ghost:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}
